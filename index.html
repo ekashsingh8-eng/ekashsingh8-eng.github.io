@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APAN STORE </title>
+    <link rel="icon" href="1a914a4ad10e38476607dd9bf0cce90d (1).png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  
+<div style="font-family: Arial, sans-serif; background: linear-gradient(90deg,#ff6ec4,#7873f5); padding:10px 20px; border-radius:15px; box-shadow:0 5px 15px rgba(0,0,0,0.2); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between;">
+
+  <!-- Logo -->
+  <div style="flex:1;">
+    <a href="#"><img src="1a914a4ad10e38476607dd9bf0cce90d (2).png" width="125px" style="border-radius:10px; box-shadow:0 3px 10px rgba(0,0,0,0.3);"></a>
+  </div>
+
+  <!-- Hamburger -->
+  <div id="menu-icon" onclick="toggleMenu()" style="display:none; font-size:28px; color:white; cursor:pointer;">☰</div>
+
+  <!-- Nav Links -->
+  <nav style="flex:2;">
+    <ul id="MenuItems" style="list-style:none; display:flex; justify-content:space-around; margin:0; padding:0; flex-wrap:wrap;">
+      <li><a href="#" style="text-decoration:none; color:white; font-weight:bold; padding:8px 15px; border-radius:8px; background-color:rgba(255,255,255,0.2); display:block; text-align:center;">Home</a></li>
+      <li><a href="#" style="text-decoration:none; color:white; font-weight:bold; padding:8px 15px; border-radius:8px; background-color:rgba(255,255,255,0.2); display:block; text-align:center;">Products</a></li>
+      <li><a href="#" style="text-decoration:none; color:white; font-weight:bold; padding:8px 15px; border-radius:8px; background-color:rgba(255,255,255,0.2); display:block; text-align:center;">About</a></li>
+      <li><a href="#" style="text-decoration:none; color:white; font-weight:bold; padding:8px 15px; border-radius:8px; background-color:rgba(255,255,255,0.2); display:block; text-align:center;">Contact</a></li>
+      <li><a href="#" style="text-decoration:none; color:white; font-weight:bold; padding:8px 15px; border-radius:8px; background-color:rgba(255,255,255,0.2); display:block; text-align:center;">Account</a></li>
+    </ul>
+  </nav>
+</div>
+
+<script>
+function toggleMenu() {
+  var menu = document.getElementById("MenuItems");
+  if(menu.style.display === "flex" && menu.style.flexDirection === "column") {
+    menu.style.display = "none"; // hide menu
+  } else {
+    menu.style.display = "flex"; 
+    menu.style.flexDirection = "column"; // vertical menu for mobile
+  }
+}
+
+// Check screen size on load & resize
+function checkScreen() {
+  var menu = document.getElementById("MenuItems");
+  var icon = document.getElementById("menu-icon");
+  if(window.innerWidth <= 800) {
+    icon.style.display = "block";   // show hamburger
+    menu.style.display = "none";    // hide menu initially
+  } else {
+    icon.style.display = "none";    // hide hamburger
+    menu.style.display = "flex";    // show horizontal menu
+    menu.style.flexDirection = "row";
+  }
+}
+
+window.addEventListener("resize", checkScreen);
+window.addEventListener("load", checkScreen);
+</script>
+
+
+<!-- search -->
+<div style="text-align: center; margin: 50px 0;">
+  <form action="#" method="get" style="display: inline-block; position: relative; width: 80%; max-width: 500px;">
+    <input 
+      type="text" 
+      name="query"
+      placeholder="Search here..." 
+      style="
+        width: 100%; 
+        font-size: 18px; 
+        padding: 12px 45px 12px 15px; 
+        border-radius: 35px; 
+        border: 1px solid #ddd; 
+        box-shadow: 0px 4px 8px rgba(0,0,0,0.2); 
+        outline: none; 
+        transition: all 0.4s ease-in-out;
+      " 
+      onfocus="this.style.borderColor='#007bff'; this.style.boxShadow='0px 6px 15px rgba(0,123,255,0.4)'; this.style.width='105%';" 
+      onblur="this.style.borderColor='#ddd'; this.style.boxShadow='0px 4px 8px rgba(0,0,0,0.2)'; this.style.width='100%';">
+    <button type="submit" style="position: absolute; top: 50%; right: 15px; transform: translateY(-50%); border: none; background: none; cursor: pointer; font-size: 18px; color: #888;">
+      <i class="fa fa-search"></i>
+    </button>
+  </form>
+</div>
+
+
+
+
+
+<div class="small-container">
+  <div class="row row-2">
+    <h2>All Products</h2>
+    <select>
+      <option value="">Default Shorting</option>
+      <option value="">Short by price</option>
+      <option value="">Short by popularity</option>
+      <option value="">Short by rating</option>
+      <option value="">Short by sale</option>
+    </select>
+  </div>
+  <div class="row">
+    <div class="col-4">
+      <img src="https://i.pinimg.com/736x/b3/54/c2/b354c27f30e94652111e313a4fc5447a.jpg" alt="" />
+      <h4>camera dslr</h4>
+      <div class="rating">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="far fa-star"></i>
+      </div>
+      <p>₹20000.00</p>
+      <button class="buy-btn">Buy Now</button>
+    </div>
+
+    <div class="col-4">
+      <img src="https://i.pinimg.com/736x/3d/f2/de/3df2de3d62b446ae154b126b71d53869.jpg" alt="" />
+      <h4>Iphone 15</h4>
+      <div class="rating">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="far fa-star"></i>
+        <i class="far fa-star"></i>
+      </div>
+      <p>₹150000.00</p>
+      <button class="buy-btn">Buy Now</button>
+    </div>
+    
+
+    <div class="col-4">
+      <img src="https://i.pinimg.com/736x/87/9b/f1/879bf113a7439bed477ca6f5ae777610.jpg" alt="" />
+      <h4>Iphone 14 pro</h4>
+      <div class="rating">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star-half-alt"></i>
+      </div>
+      <p>₹135000.00</p>
+<button class="buy-btn">Buy Now</button>
+
+    </div>
+
+    <div class="col-4">
+      <img src="https://i.pinimg.com/736x/00/48/a7/0048a7ec27539ccd6437b7b0087f4108.jpg" alt="" />
+      <h4>Samsung s24 ultra</h4>
+      <div class="rating">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="far fa-star"></i>
+        <i class="far fa-star"></i>
+        <i class="far fa-star"></i>
+      </div>
+      <p>₹150000.00</p>
+      <button class="buy-btn">Buy Now</button>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-4">
+      <img src="https://i.pinimg.com/1200x/48/0f/a3/480fa3f32a1c2d36e280acc97ed06e6b.jpg" alt="" />
+      <h4>Oneplus 15</h4>
+      <div class="rating">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="far fa-star"></i>
+      </div>
+      <p>₹80000.00</p>
+      <button class="buy-btn">Buy Now</button>
+    </div>
+
+    <div class="col-4">
+      <img src="https://i.pinimg.com/736x/fd/f8/a2/fdf8a23772fef9b5e32d56ec3146962d.jpg" alt="" />
+      <h4>Redmi Note 15 Pro</h4>
+      <div class="rating">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="far fa-star"></i>
+        <i class="far fa-star"></i>
+      </div>
+      <p>₹32000.00</p>
+      <button class="buy-btn">Buy Now</button>
+    </div>
+
+    <div class="col-4">
+      <img src="https://i.pinimg.com/1200x/72/a9/fe/72a9fed1950ff62053cb4807daac6707.jpg" alt="" />
+      <h4>Realme GT Neo 5 </h4> 
+      <div class="rating">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star-half-alt"></i>
+      </div>
+      <p>₹38000.00</p>
+      <button class="buy-btn">Buy Now</button>
+    </div>
+
+    <div class="col-4">
+      <img src="https://i.pinimg.com/736x/3f/93/c4/3f93c4d414c5de1d3468afefc754c31c.jpg" alt="" />
+      <h4>Oppo Reno 11</h4>
+      <div class="rating">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="far fa-star"></i>
+        <i class="far fa-star"></i>
+        <i class="far fa-star"></i>
+      </div>
+      <p>₹39000.00</p>
+      <button class="buy-btn">Buy Now</button>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-4">
+      <img src="https://i.pinimg.com/736x/b8/71/4e/b8714e5f7937d4280fcf109d68718dcd.jpg" alt="" />
+      <h4>Gaming Mechanical Keyboard</h4>
+      <div class="rating">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="far fa-star"></i>
+      </div>
+      <p>₹6500.00</p>
+      <button class="buy-btn">Buy Now</button>
+    </div>
+
+    <div class="col-4">
+      <img src="https://i.pinimg.com/736x/1d/32/52/1d32520ba3612bffd9782be643c29901.jpg" alt="" />
+      <h4>Gaming Headset RGB</h4>
+      <div class="rating">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="far fa-star"></i>
+        <i class="far fa-star"></i>
+      </div>
+      <p>₹4500.00</p>
+      <button class="buy-btn">Buy Now</button>
+
+    </div>
+
+    <div class="col-4">
+      <img src="https://i.pinimg.com/736x/af/cf/03/afcf038fd5c68b7bfbc6956695d116eb.jpg" alt="" />
+      <h4>PlayStation 5 Console</h4>
+      <div class="rating">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star-half-alt"></i>
+      </div>
+      <p>₹75000.00</p>
+      <button class="buy-btn">Buy Now</button>
+    </div>
+
+    <div class="col-4">
+      <img src="https://i.pinimg.com/736x/e1/5c/69/e15c69d98d663892c3832d5e33c0c346.jpg" alt="" />
+      <h4>ASUS ROG Gaming Laptop</h4>
+      <div class="rating">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="far fa-star"></i>
+        <i class="far fa-star"></i>
+        <i class="far fa-star"></i>
+      </div>
+      <p>₹180000.00</p>
+      <button class="buy-btn">Buy Now</button>
+    </div>
+  </div>
+
+  <div class="row">
+    <div class="col-4">
+      <img src="https://i.pinimg.com/736x/50/5b/36/505b36a0ed653b7891950d578dde02c6.jpg" alt="" />
+      <h4>lamp</h4>
+      <div class="rating">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="far fa-star"></i>
+      </div>
+      <p>₹1000.00</p>
+      <button class="buy-btn">Buy Now</button>
+    </div>
+
+    <div class="col-4">
+      <img src="https://i.pinimg.com/1200x/c1/58/e1/c158e17fa982c0b9ccb2485ef173479a.jpg" alt="" />
+      <h4>Gaming pc</h4>
+      <div class="rating">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="far fa-star"></i>
+        <i class="far fa-star"></i>
+      </div>
+      <p>₹150000.00</p>
+      <button class="buy-btn">Buy Now</button>
+    </div>
+
+    <div class="col-4">
+  <img src="https://i.pinimg.com/736x/d7/1c/66/d71c665f8bf1f44fd7fc4c28c59cefb1.jpg" alt="Book" />
+  <h4>Book</h4>
+  <div class="rating">
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star"></i>
+    <i class="fas fa-star-half-alt"></i>
+  </div>
+  <p>₹500.00</p>
+  <button class="buy-btn">Buy Now</button>
+</div>
+
+
+
+    <div class="col-4">
+      <img src="https://i.pinimg.com/736x/a7/5f/85/a75f8515fc4bfc49b6e85f8e304fb3fa.jpg" alt="" />
+      <h4>Camera</h4>
+      <div class="rating">
+        <i class="fas fa-star"></i>
+        <i class="fas fa-star"></i>
+        <i class="far fa-star"></i>
+        <i class="far fa-star"></i>
+        <i class="far fa-star"></i>
+      </div>
+      <p>₹15700.00</p>
+      <button class="buy-btn">Buy Now</button>
+    </div>
+  </div>
+
+  <div class="page-btn">
+    <span>1</span>
+    <span>2</span>
+    <span>3</span>
+    <span>4</span>
+    <span>&#8594;</span>
+  </div>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+  <div class="container">
+    <div class="row">
+      <div class="footer-col-1">
+        <h3>VISIT OUR WEBSITE </h3>
+        <p>Shop online easily from our website anytime, anywhere</p>
+        <div class="app-logo">
+          <img src="https://i.pinimg.com/736x/0f/b3/b1/0fb3b136f63cc32aabbc1ef1bef0f6e9.jpg" alt="" />
+          <img src="https://i.pinimg.com/736x/c4/f8/14/c4f8143f5d15e023d9ce8eccb10715f9.jpg" alt="" />
+        </div>
+      </div>
+
+      <div class="footer" style="text-align:center; padding:10px;">
+  <img 
+    src="https://i.pinimg.com/736x/81/88/ef/8188efbb647b02aec7b154b8a7485394.jpg" 
+    alt="" 
+    style="width:80px; height:auto;" 
+  />
+  <p style="font-size:12px; margin:5px 0 0;">
+  <form
+  action="https://formspree.io/f/xeelzgke"
+  method="POST"
+  style="background-color: black; padding: 20px; border-radius: 10px; color: white; max-width: 400px;"
+>
+  <label style="display: block; margin-bottom: 10px;">
+    Your email:
+    <input type="email" name="email" style="width: 100%; padding: 8px; margin-top: 5px; border-radius: 5px; border: none;">
+  </label>
+  
+  <label style="display: block; margin-bottom: 10px;">
+    Your message:
+    <textarea name="message" style="width: 100%; padding: 8px; margin-top: 5px; border-radius: 5px; border: none;"></textarea>
+  </label>
+  
+  <button type="submit" style="background-color:#18bac5; color: black; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer;">
+    Send
+  </button>
+</form>
+
+  </p>
+</div>
+
+
+      <div class="footer">
+  <h3>Follow Us</h3>
+  <ul>
+    <li><a href="https://www.facebook.com/share/17FqGYuNqZ/" target="_blank">Facebook</a></li>
+    <li><a href="https://www.tiktok.com/@ekashsingh5?_r=1&_t=ZS-9419QHcfywJ" target="_blank">Tik Tok</a></li>
+    <li><a href="https://www.instagram.com/ekash_singh1272?igsh=MWF3aTZ2eTFqYXZhdA==" target="_blank">Instagram</a></li>
+    <li><a href="https://www.youtube.com/@Strff-g2t/featured" target="_blank">YouTube</a></li>
+  </ul>
+</div><lt>
+
+
+    </div>
+    <hr />
+    <p class="copyright">Copyright &copy; 2026 - Apan store</p>
+  </div>
+</div>
+
+<!-- js for toggle menu -->
+<script>
+  var MenuItems = document.getElementById('MenuItems');
+  MenuItems.style.maxHeight = '0px';
+
+  function menutoggle() {
+    if (MenuItems.style.maxHeight == '0px') {
+      MenuItems.style.maxHeight = '200px';
+    } else {
+      MenuItems.style.maxHeight = '0px';
+    }
+  }
+</script>  
+
+</body>
+</html>
